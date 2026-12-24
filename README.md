@@ -14,11 +14,6 @@ docker tag mon-app:dev ghcr.io/lahsainiyassine/mon-app-devops:1.0.0
 
 ## Captures d'écran d'exécution
 
-### 1. Application statique `index.html` packagée dans l'image Nginx
-![Application statique `index.html` packagée dans l'image Nginx](screenshots/01-app-mon-app-devops.png)
-
-### 2. Workflow GitHub Actions de publication vers `ghcr.io`
-![Workflow GitHub Actions de publication vers `ghcr.io`](screenshots/02-workflow-ghcr-automatise.png)
-
-### 3. Commandes Docker Hub / GHCR et validation `bash -n`
-![Commandes Docker Hub / GHCR et validation `bash -n`](screenshots/03-script-dockerhub-et-ghcr.png)
+<img width="1280" height="820" alt="01-app-mon-app-devops" src="https://github.com/user-attachments/assets/af054cc6-b211-4b90-b67e-4400ac883808" />
+<img width="983" height="399" alt="03-script-dockerhub-et-ghcr" src="https://github.com/user-attachments/assets/9eb45e4b-1718-4420-b49b-8a35545aee78" />
+<img width="983" height="399" alt="02-workflow-ghcr-automatise" src="https://github.com/user-attachments/assets/75ae6a4b-f8cf-4c28-bb3e-1a134113f9ad" />
