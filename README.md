@@ -1,6 +1,5 @@
 # Lab 13 Git : Maîtriser les Registres Docker — Docker Hub et GHCR
 
-Dépôt : `https://github.com/lahsainiyassine/lab13-git`
 
 Application `mon-app-devops` packagée (`Dockerfile` + `index.html`), script complet Docker Hub & GHCR (`scripts/publish-registries.sh` : `login`, `tag` semver, `push`, `rmi`, `pull`), et publication automatisée vers `ghcr.io` via `.github/workflows/ghcr-publish.yml`.
 
